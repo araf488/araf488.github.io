@@ -234,7 +234,7 @@
 
       <div class="skills">
         <article class="skill reveal">
-          <h3>Languages</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M9 7.5 3.5 12 9 16.5M15 7.5 20.5 12 15 16.5M13.4 4.5l-2.8 15"/></svg></span>Languages</h3>
           <ul class="chips">
             <li class="chip">Java (8–17)</li><li class="chip">C#</li><li class="chip">Dart</li>
             <li class="chip">JavaScript</li><li class="chip">SQL</li><li class="chip">HTML / CSS</li>
@@ -242,7 +242,7 @@
         </article>
 
         <article class="skill reveal">
-          <h3>Backend</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span>Backend</h3>
           <ul class="chips">
             <li class="chip">Spring Boot</li><li class="chip">.NET / ASP.NET Core</li><li class="chip">Quarkus</li>
             <li class="chip">Hibernate / JPA</li><li class="chip">REST APIs</li><li class="chip">GraphQL</li>
@@ -251,7 +251,7 @@
         </article>
 
         <article class="skill reveal">
-          <h3>Frontend &amp; Mobile</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="2.5" y="4" width="13" height="11" rx="2"/><path d="M2.5 8h13"/><rect x="15" y="9" width="6.5" height="11" rx="1.8"/><path d="M17.6 17.6h1.3"/></svg></span>Frontend &amp; Mobile</h3>
           <ul class="chips">
             <li class="chip">React</li><li class="chip">Next.js</li><li class="chip">Flutter</li>
             <li class="chip">JavaFX</li><li class="chip">Bootstrap</li><li class="chip">jQuery</li>
@@ -259,7 +259,7 @@
         </article>
 
         <article class="skill reveal">
-          <h3>Databases &amp; Caching</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg></span>Databases &amp; Caching</h3>
           <ul class="chips">
             <li class="chip">MongoDB (Atlas)</li><li class="chip">PostgreSQL</li><li class="chip">MySQL</li>
             <li class="chip">Oracle</li><li class="chip">Redis</li>
@@ -267,7 +267,7 @@
         </article>
 
         <article class="skill reveal">
-          <h3>Payments &amp; Billing</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19"/><path d="M6 15h4"/></svg></span>Payments &amp; Billing</h3>
           <ul class="chips">
             <li class="chip">Stripe</li><li class="chip">SSLCommerz</li><li class="chip">Softpay (softPOS)</li>
             <li class="chip">Subscriptions</li><li class="chip">Webhooks</li>
@@ -275,14 +275,14 @@
         </article>
 
         <article class="skill reveal">
-          <h3>Messaging &amp; Search</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M3.5 11.5 20.5 4l-7 16.5-2.4-6.6z"/><path d="M11.1 13.9 20.5 4"/></svg></span>Messaging &amp; Search</h3>
           <ul class="chips">
             <li class="chip">Apache Kafka</li><li class="chip">RabbitMQ</li><li class="chip">Elasticsearch</li>
           </ul>
         </article>
 
         <article class="skill reveal">
-          <h3>Architecture &amp; Practices</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2.8 21 7l-9 4.2L3 7z"/><path d="m3 12 9 4.2L21 12M3 16.8 12 21l9-4.2"/></svg></span>Architecture &amp; Practices</h3>
           <ul class="chips">
             <li class="chip">Clean Architecture</li><li class="chip">SOLID</li><li class="chip">Design Patterns</li>
             <li class="chip">MVC / MVP / MVVM</li><li class="chip">TDD</li><li class="chip">UML</li>
@@ -291,7 +291,7 @@
         </article>
 
         <article class="skill reveal">
-          <h3>DevOps &amp; Tools</h3>
+          <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M14.5 5.2a4 4 0 0 0 5.3 5.3L21 12l-9 9-3.5-1.2A4 4 0 0 0 3.2 14L2 12.5l9-9z"/><path d="M7.5 16.5h.01"/></svg></span>DevOps &amp; Tools</h3>
           <ul class="chips">
             <li class="chip">Docker</li><li class="chip">AWS / Azure / GCP</li><li class="chip">Git &amp; GitHub</li>
             <li class="chip">Maven</li><li class="chip">Gradle</li><li class="chip">IntelliJ IDEA</li>
@@ -423,6 +423,40 @@
       <div class="projects">
 
         <article class="project project--featured reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: a point-of-sale screen, an order total and a contactless card payment">
+              <rect class="pv-panel" x="42" y="26" width="168" height="128" rx="12"/>
+              <rect class="pv-soft" x="56" y="40" width="140" height="22" rx="6"/>
+              <rect class="pv-accent" x="64" y="47" width="36" height="8" rx="4"/>
+              <g class="pv-seq">
+                <rect class="pv-soft pv-pop" x="56" y="74" width="42" height="30" rx="6"/>
+                <rect class="pv-soft pv-pop" x="105" y="74" width="42" height="30" rx="6"/>
+                <rect class="pv-soft pv-pop" x="154" y="74" width="42" height="30" rx="6"/>
+                <rect class="pv-soft pv-pop" x="56" y="112" width="42" height="30" rx="6"/>
+                <rect class="pv-accent pv-pop" x="105" y="112" width="42" height="30" rx="6"/>
+              </g>
+              <rect class="pv-soft pv-pop" x="154" y="112" width="42" height="30" rx="6"/>
+
+              <rect class="pv-panel" x="248" y="20" width="150" height="140" rx="10"/>
+              <rect class="pv-dim" x="264" y="36" width="58" height="7" rx="3.5"/>
+              <rect class="pv-dim" x="264" y="58" width="72" height="6" rx="3"/><rect class="pv-dim" x="348" y="58" width="34" height="6" rx="3"/>
+              <rect class="pv-dim" x="264" y="76" width="58" height="6" rx="3"/><rect class="pv-dim" x="348" y="76" width="34" height="6" rx="3"/>
+              <rect class="pv-dim" x="264" y="94" width="66" height="6" rx="3"/><rect class="pv-dim" x="348" y="94" width="34" height="6" rx="3"/>
+              <line class="pv-line" x1="264" y1="112" x2="382" y2="112"/>
+              <rect class="pv-dim" x="264" y="126" width="44" height="10" rx="5"/>
+              <rect class="pv-accent pv-grow" x="316" y="126" width="66" height="10" rx="5"/>
+
+              <rect class="pv-panel pv-pop" x="436" y="74" width="118" height="72" rx="11"/>
+              <rect class="pv-accent" x="450" y="90" width="24" height="17" rx="4"/>
+              <rect class="pv-dim" x="450" y="120" width="62" height="7" rx="3.5"/>
+              <g class="pv-stroke pv-seq">
+                <path class="pv-fade" d="M566 78a20 20 0 0 1 0 28"/>
+                <path class="pv-fade" d="M580 68a36 36 0 0 1 0 48"/>
+                <path class="pv-fade" d="M594 58a52 52 0 0 1 0 68"/>
+              </g>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge badge--lead">Team Lead</span>
             <h3 class="project__title">
@@ -431,6 +465,7 @@
               </a>
             </h3>
           </div>
+          <p class="project__org"><span>Selise Digital Platforms</span></p>
           <p class="project__subtitle mono">“Voller Laden. Volle Kontrolle.” · Hospitality platform, Switzerland</p>
           <p class="project__desc">
             All-in-one platform for Swiss restaurants, cafés, bars and food trucks — POS, reservations,
@@ -456,6 +491,28 @@
         </article>
 
         <article class="project reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: a DRM-locked video player beside a list of lessons">
+              <rect class="pv-panel" x="20" y="28" width="176" height="108" rx="10"/>
+              <circle class="pv-accent pv-pop" cx="108" cy="76" r="21"/>
+              <path class="pv-pop" d="M102 68l14 8-14 8z" fill="var(--bg)"/>
+              <rect class="pv-dim" x="34" y="116" width="148" height="5" rx="2.5"/>
+              <rect class="pv-accent pv-grow" x="34" y="116" width="148" height="5" rx="2.5"/>
+              <rect class="pv-panel pv-pop" x="162" y="38" width="26" height="26" rx="8"/>
+              <path class="pv-stroke" style="stroke-width:1.6" d="M170 50v-3a5 5 0 0 1 10 0v3"/>
+              <rect class="pv-accent" x="169" y="49" width="12" height="9" rx="2"/>
+              <g class="pv-seq">
+                <rect class="pv-soft pv-pop" x="210" y="32" width="88" height="26" rx="7"/>
+                <rect class="pv-soft pv-pop" x="210" y="66" width="88" height="26" rx="7"/>
+                <rect class="pv-soft pv-pop" x="210" y="100" width="88" height="26" rx="7"/>
+              </g>
+              <rect class="pv-accent" x="220" y="42" width="8" height="7" rx="2"/>
+              <rect class="pv-dim" x="234" y="42" width="52" height="6" rx="3"/>
+              <rect class="pv-dim" x="220" y="76" width="66" height="6" rx="3"/>
+              <rect class="pv-dim" x="220" y="110" width="44" height="6" rx="3"/>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge badge--lead">Team Lead</span>
             <h3 class="project__title">
@@ -464,6 +521,7 @@
               </a>
             </h3>
           </div>
+          <p class="project__org"><span>Selise Digital Platforms</span></p>
           <p class="project__subtitle mono">Your Career. Accelerated.</p>
           <p class="project__desc">
             Online learning platform serving 60,000+ learners with on-demand video courses, live instructor
@@ -485,6 +543,28 @@
         </article>
 
         <article class="project reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: a search bar above a branching clinical decision algorithm">
+              <rect class="pv-panel" x="30" y="20" width="260" height="28" rx="14"/>
+              <circle class="pv-stroke" style="stroke-width:1.6" cx="50" cy="33" r="6"/>
+              <line class="pv-stroke" style="stroke-width:1.6" x1="55" y1="38" x2="60" y2="43"/>
+              <rect class="pv-dim" x="72" y="30" width="96" height="6" rx="3"/>
+
+              <rect class="pv-panel" x="124" y="62" width="72" height="26" rx="8"/>
+              <rect class="pv-accent" x="136" y="72" width="34" height="6" rx="3"/>
+              <path class="pv-line" d="M160 88v14H86v12"/>
+              <path class="pv-stroke pv-fade" style="stroke-width:1.8" d="M160 88v14h74v12"/>
+              <g class="pv-seq">
+                <rect class="pv-panel pv-pop" x="50" y="114" width="72" height="26" rx="8"/>
+                <rect class="pv-panel pv-pop" x="198" y="114" width="72" height="26" rx="8"/>
+              </g>
+              <rect class="pv-dim" x="62" y="124" width="38" height="6" rx="3"/>
+              <rect class="pv-accent" x="210" y="124" width="38" height="6" rx="3"/>
+              <path class="pv-stroke pv-fade" style="stroke-width:1.8" d="M234 140v10"/>
+              <rect class="pv-accent2 pv-pop" x="220" y="150" width="28" height="10" rx="5"/>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge">Developer</span>
             <h3 class="project__title">
@@ -493,6 +573,7 @@
               </a>
             </h3>
           </div>
+          <p class="project__org"><span>Selise Digital Platforms</span></p>
           <p class="project__subtitle mono">Clinical algorithms · University Hospital Basel</p>
           <p class="project__desc">
             Clinical decision-support and knowledge-management platform used by Swiss hospitals and
@@ -508,6 +589,29 @@
         </article>
 
         <article class="project reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: a row of colleague avatars above two intranet news cards">
+              <g class="pv-seq">
+                <circle class="pv-accent pv-pop" cx="42" cy="40" r="14"/>
+                <circle class="pv-soft pv-pop" cx="76" cy="40" r="14"/>
+                <circle class="pv-soft pv-pop" cx="110" cy="40" r="14"/>
+                <circle class="pv-accent2 pv-pop" cx="144" cy="40" r="14"/>
+              </g>
+              <rect class="pv-dim" x="172" y="32" width="54" height="6" rx="3"/>
+              <rect class="pv-dim" x="172" y="44" width="34" height="6" rx="3"/>
+
+              <rect class="pv-panel" x="26" y="72" width="128" height="84" rx="9"/>
+              <rect class="pv-soft" x="38" y="84" width="104" height="32" rx="6"/>
+              <rect class="pv-dim" x="38" y="124" width="82" height="6" rx="3"/>
+              <rect class="pv-dim" x="38" y="136" width="56" height="6" rx="3"/>
+
+              <rect class="pv-panel pv-pop" x="166" y="72" width="128" height="84" rx="9"/>
+              <rect class="pv-accent pv-pop" x="178" y="84" width="104" height="32" rx="6" opacity=".3"/>
+              <rect class="pv-dim" x="178" y="124" width="70" height="6" rx="3"/>
+              <rect class="pv-dim" x="178" y="136" width="48" height="6" rx="3"/>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge">Developer</span>
             <h3 class="project__title">
@@ -516,6 +620,7 @@
               </a>
             </h3>
           </div>
+          <p class="project__org"><span>Metatude Asia</span></p>
           <p class="project__subtitle mono">Now Fellow Intranet · 350+ organisations</p>
           <p class="project__desc">
             Social intranet for a European product suite, used across hospitality, logistics, healthcare and
@@ -530,6 +635,27 @@
         </article>
 
         <article class="project reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: a course-completion progress ring beside a list of lessons">
+              <circle cx="74" cy="90" r="33" fill="none" stroke="var(--border-strong)" stroke-width="9"/>
+              <circle class="pv-draw" cx="74" cy="90" r="33" fill="none" stroke="var(--accent)"
+                      stroke-width="9" stroke-linecap="round" transform="rotate(-90 74 90)"/>
+              <rect class="pv-accent" x="60" y="86" width="28" height="8" rx="4"/>
+
+              <g class="pv-seq">
+                <rect class="pv-panel pv-pop" x="140" y="36" width="152" height="30" rx="8"/>
+                <rect class="pv-panel pv-pop" x="140" y="76" width="152" height="30" rx="8"/>
+                <rect class="pv-panel pv-pop" x="140" y="116" width="152" height="30" rx="8"/>
+              </g>
+              <rect class="pv-accent" x="152" y="47" width="10" height="8" rx="2"/>
+              <rect class="pv-dim" x="170" y="47" width="72" height="7" rx="3.5"/>
+              <rect class="pv-accent" x="152" y="87" width="10" height="8" rx="2"/>
+              <rect class="pv-dim" x="170" y="87" width="88" height="7" rx="3.5"/>
+              <rect class="pv-soft" x="152" y="127" width="10" height="8" rx="2"/>
+              <rect class="pv-dim" x="170" y="127" width="58" height="7" rx="3.5"/>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge">Developer</span>
             <h3 class="project__title">
@@ -538,6 +664,7 @@
               </a>
             </h3>
           </div>
+          <p class="project__org"><span>Metatude Asia</span></p>
           <p class="project__subtitle mono">Now Fellow LMS · McDonald's, AkzoNobel, KIOXIA</p>
           <p class="project__desc">
             Corporate eLearning platform for onboarding and compliance training. Course designer with
@@ -552,10 +679,28 @@
         </article>
 
         <article class="project reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: a ledger of account transactions next to a padlock for role-based access">
+              <rect class="pv-panel" x="26" y="28" width="196" height="126" rx="10"/>
+              <rect class="pv-soft" x="26" y="28" width="196" height="28" rx="10"/>
+              <rect class="pv-dim" x="40" y="39" width="48" height="6" rx="3"/>
+              <rect class="pv-dim" x="148" y="39" width="34" height="6" rx="3"/>
+              <g class="pv-seq">
+                <g class="pv-pop"><rect class="pv-dim" x="40" y="72" width="72" height="6" rx="3"/><rect class="pv-accent" x="156" y="70" width="48" height="9" rx="4.5"/></g>
+                <g class="pv-pop"><rect class="pv-dim" x="40" y="96" width="58" height="6" rx="3"/><rect class="pv-accent" x="156" y="94" width="48" height="9" rx="4.5" opacity=".62"/></g>
+                <g class="pv-pop"><rect class="pv-dim" x="40" y="120" width="80" height="6" rx="3"/><rect class="pv-accent" x="156" y="118" width="48" height="9" rx="4.5" opacity=".34"/></g>
+              </g>
+              <rect class="pv-panel pv-pop" x="238" y="62" width="58" height="58" rx="13"/>
+              <path class="pv-stroke" d="M255 90v-8a12 12 0 0 1 24 0v8"/>
+              <rect class="pv-accent" x="253" y="88" width="28" height="22" rx="5"/>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge badge--lead">Team Lead</span>
             <h3 class="project__title">Account Management System</h3>
           </div>
+          <p class="project__org"><span>ATI Limited</span></p>
           <p class="project__desc">
             Financial account-management system with secured, role-based access across accounts,
             transactions and reporting.
@@ -567,6 +712,32 @@
         </article>
 
         <article class="project reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: an ERP dashboard with KPI tiles above a bar chart">
+              <g class="pv-seq">
+                <rect class="pv-panel pv-pop" x="24" y="24" width="84" height="44" rx="9"/>
+                <rect class="pv-panel pv-pop" x="118" y="24" width="84" height="44" rx="9"/>
+                <rect class="pv-panel pv-pop" x="212" y="24" width="84" height="44" rx="9"/>
+              </g>
+              <rect class="pv-accent" x="36" y="38" width="26" height="9" rx="4.5"/>
+              <rect class="pv-dim" x="36" y="53" width="46" height="5" rx="2.5"/>
+              <rect class="pv-accent2" x="130" y="38" width="26" height="9" rx="4.5"/>
+              <rect class="pv-dim" x="130" y="53" width="38" height="5" rx="2.5"/>
+              <rect class="pv-accent" x="224" y="38" width="26" height="9" rx="4.5" opacity=".6"/>
+              <rect class="pv-dim" x="224" y="53" width="52" height="5" rx="2.5"/>
+
+              <rect class="pv-panel" x="24" y="80" width="272" height="76" rx="9"/>
+              <line class="pv-line" x1="42" y1="140" x2="278" y2="140"/>
+              <g class="pv-seq">
+                <rect class="pv-accent pv-rise" x="56" y="106" width="20" height="34" rx="4"/>
+                <rect class="pv-accent pv-rise" x="96" y="96" width="20" height="44" rx="4"/>
+                <rect class="pv-accent pv-rise" x="136" y="114" width="20" height="26" rx="4"/>
+                <rect class="pv-accent pv-rise" x="176" y="92" width="20" height="48" rx="4"/>
+                <rect class="pv-accent2 pv-rise" x="216" y="102" width="20" height="38" rx="4"/>
+              </g>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge">Developer</span>
             <h3 class="project__title">
@@ -575,6 +746,7 @@
               </a>
             </h3>
           </div>
+          <p class="project__org"><span>Ctrends Software</span></p>
           <p class="project__subtitle mono">Enterprise business suite</p>
           <p class="project__desc">
             ERP suite automating an organisation's critical information management from a management
@@ -588,10 +760,37 @@
         </article>
 
         <article class="project reveal">
+          <div class="project__cover">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
+                 aria-label="Illustration: a desktop application window listing stock items beside a barcode being scanned">
+              <rect class="pv-panel" x="24" y="24" width="272" height="132" rx="10"/>
+              <rect class="pv-soft" x="24" y="24" width="272" height="26" rx="10"/>
+              <circle class="pv-accent" cx="44" cy="37" r="4"/>
+              <circle class="pv-dim" cx="58" cy="37" r="4"/>
+              <circle class="pv-dim" cx="72" cy="37" r="4"/>
+              <g class="pv-seq">
+                <rect class="pv-dim pv-pop" x="44" y="68" width="92" height="7" rx="3.5"/>
+                <rect class="pv-dim pv-pop" x="44" y="88" width="72" height="7" rx="3.5"/>
+                <rect class="pv-dim pv-pop" x="44" y="108" width="86" height="7" rx="3.5"/>
+                <rect class="pv-dim pv-pop" x="44" y="128" width="62" height="7" rx="3.5"/>
+              </g>
+              <rect class="pv-soft" x="166" y="62" width="108" height="78" rx="8"/>
+              <g fill="var(--text)" opacity=".5">
+                <rect x="178" y="78" width="4" height="40"/><rect x="186" y="78" width="2" height="40"/>
+                <rect x="192" y="78" width="5" height="40"/><rect x="201" y="78" width="2" height="40"/>
+                <rect x="207" y="78" width="3" height="40"/><rect x="214" y="78" width="5" height="40"/>
+                <rect x="223" y="78" width="2" height="40"/><rect x="229" y="78" width="4" height="40"/>
+                <rect x="237" y="78" width="3" height="40"/><rect x="244" y="78" width="5" height="40"/>
+                <rect x="253" y="78" width="2" height="40"/><rect x="259" y="78" width="4" height="40"/>
+              </g>
+              <rect class="pv-accent pv-scan" x="172" y="72" width="96" height="3" rx="1.5"/>
+            </svg>
+          </div>
           <div class="project__top">
             <span class="badge badge--solo">Individual</span>
             <h3 class="project__title">UVO Enterprise Shop Solution</h3>
           </div>
+          <p class="project__org"><span>Digisyss Technology</span></p>
           <p class="project__desc">
             Retail shop-management desktop application — inventory, sales and reporting, built solo
             end to end.
