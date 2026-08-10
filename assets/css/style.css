@@ -172,7 +172,10 @@ strong { color: var(--text); font-weight: 600; }
 :root[data-theme="dark"]  .icon--moon { display: none; }
 :root[data-theme="light"] .icon--sun  { display: none; }
 
-.nav__burger { display: none; flex-direction: column; gap: 4px; }
+/* display:flex here overrides .icon-btn's grid + place-items:center, so the
+   bars need their own centring — align-items handles the cross axis, but
+   without justify-content they stack from the top of the 40px button. */
+.nav__burger { display: none; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
 .nav__burger span {
   width: 18px; height: 2px; border-radius: 2px; background: currentColor;
   transition: transform .25s var(--ease), opacity .2s var(--ease);
@@ -261,6 +264,12 @@ strong { color: var(--text); font-weight: 600; }
   transition: transform .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
 }
 .hero__social a:hover { transform: translateY(-3px); color: var(--accent); border-color: var(--accent-line); }
+
+/* Official brand marks, kept at their real colours. GitHub's is near-black,
+   so on the dark theme it is driven to white — it is a single-colour mark,
+   which plain inversion would turn into a pale complement rather than white. */
+.brand-ico { width: 22px; height: 22px; object-fit: contain; }
+:root[data-theme="dark"] .brand-ico--adapt { filter: brightness(0) invert(1); }
 
 /* Portrait with a gradient ring and floating tech chips. */
 .hero__figure { position: relative; justify-self: center; }
@@ -588,12 +597,16 @@ strong { color: var(--text); font-weight: 600; }
   transition: transform .25s var(--ease), border-color .25s var(--ease), box-shadow .25s var(--ease);
 }
 .contact__card:hover { transform: translateY(-4px); color: var(--text); border-color: var(--accent-line); box-shadow: var(--shadow-md); }
+/* Neutral tile: the icons now carry their own brand colour, and an accent
+   wash behind them fought with reds and greens. */
 .contact__icon {
   display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: .6rem;
   border-radius: 13px; color: var(--accent);
-  background: var(--accent-wash); border: 1px solid var(--accent-line);
-  transition: transform .25s var(--ease);
+  background: var(--surface-2); border: 1px solid var(--border);
+  transition: transform .25s var(--ease), border-color .25s var(--ease);
 }
+.contact__card:hover .contact__icon { border-color: var(--accent-line); }
+.contact__icon .brand-ico { width: 24px; height: 24px; }
 .contact__card:hover .contact__icon { transform: scale(1.08) rotate(-4deg); }
 .contact__label { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-faint); }
 .contact__value { font-size: .95rem; font-weight: 500; word-break: break-word; }
