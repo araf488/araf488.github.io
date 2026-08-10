@@ -365,13 +365,29 @@ strong { color: var(--text); font-weight: 600; }
 
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
 .chip {
-  display: inline-flex; align-items: center; padding: .38rem .78rem;
+  display: inline-flex; align-items: center; gap: .42rem; padding: .38rem .78rem;
   border-radius: 999px; font-size: .84rem; font-weight: 500; white-space: nowrap;
   color: var(--text-muted); background: var(--surface-2); border: 1px solid var(--border);
   transition: color .2s var(--ease), border-color .2s var(--ease), background-color .2s var(--ease);
 }
 .skill .chip:hover { color: var(--accent); border-color: var(--accent-line); background: var(--accent-wash); }
 .chips--sm .chip { padding: .26rem .6rem; font-size: .76rem; }
+
+/* Official brand marks, vendored under assets/img/tech/ so the page stays
+   self-contained. Kept at their real colours. */
+.chip__logo {
+  width: 16px; height: 16px; flex: none;
+  object-fit: contain;
+  transition: transform .2s var(--ease);
+}
+.chip:hover .chip__logo { transform: scale(1.15); }
+
+/* Some marks are essentially black and vanish against the dark surface.
+   Two-tone logos are inverted, which preserves their internal contrast;
+   single-colour ones are driven to solid white instead, since inverting a
+   flat dark colour just produces its pastel complement. */
+:root[data-theme="dark"] .chip__logo--invert { filter: invert(1); }
+:root[data-theme="dark"] .chip__logo--white  { filter: brightness(0) invert(1); }
 
 /* ------------------------------ Experience ------------------------------ */
 .timeline { position: relative; padding-left: 30px; }
@@ -451,6 +467,23 @@ strong { color: var(--text); font-weight: 600; }
 }
 .project--featured .project__cover { aspect-ratio: 32 / 9; }
 .project__cover svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* Illustration palette. Deliberately the same hues in both themes — these
+   are object colours (a tomato, a card, a stock badge), not UI chrome, so
+   they should not shift when the theme does. */
+:root {
+  --pv-red:#ef4444; --pv-orange:#f97316; --pv-amber:#f59e0b; --pv-yellow:#facc15;
+  --pv-green:#22c55e; --pv-emerald:#10b981; --pv-teal:#14b8a6; --pv-cyan:#06b6d4;
+  --pv-blue:#3b82f6; --pv-indigo:#6366f1; --pv-violet:#8b5cf6; --pv-pink:#ec4899;
+}
+.pv-red{fill:var(--pv-red)}       .pv-orange{fill:var(--pv-orange)}
+.pv-amber{fill:var(--pv-amber)}   .pv-yellow{fill:var(--pv-yellow)}
+.pv-green{fill:var(--pv-green)}   .pv-emerald{fill:var(--pv-emerald)}
+.pv-teal{fill:var(--pv-teal)}     .pv-cyan{fill:var(--pv-cyan)}
+.pv-blue{fill:var(--pv-blue)}     .pv-indigo{fill:var(--pv-indigo)}
+.pv-violet{fill:var(--pv-violet)} .pv-pink{fill:var(--pv-pink)}
+.pv-s-green{stroke:var(--pv-green)} .pv-s-red{stroke:var(--pv-red)}
+.pv-s-amber{stroke:var(--pv-amber)} .pv-s-blue{stroke:var(--pv-blue)}
 
 .pv-panel   { fill: var(--surface); stroke: var(--border-strong); stroke-width: 1.2; }
 .pv-soft    { fill: var(--surface-2); stroke: var(--border); stroke-width: 1; }

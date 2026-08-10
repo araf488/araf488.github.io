@@ -86,6 +86,31 @@
   </div>
 </header>
 
+<!-- Shared illustration defs: one copy, referenced by every project cover. -->
+<svg class="pv-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="pvShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#000" flood-opacity=".28"/>
+    </filter>
+    <linearGradient id="pvGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pvCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="pvVideo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4338ca"/><stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+    <linearGradient id="pvRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="pvGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+</svg>
+
 <main id="main">
 
   <!-- ============================= HERO ============================= -->
@@ -236,16 +261,16 @@
         <article class="skill reveal">
           <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M9 7.5 3.5 12 9 16.5M15 7.5 20.5 12 15 16.5M13.4 4.5l-2.8 15"/></svg></span>Languages</h3>
           <ul class="chips">
-            <li class="chip">Java (8–17)</li><li class="chip">C#</li><li class="chip">Dart</li>
-            <li class="chip">JavaScript</li><li class="chip">SQL</li><li class="chip">HTML / CSS</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/java-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Java (8–17)</li><li class="chip"><img class="chip__logo" src="assets/img/tech/csharp-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">C#</li><li class="chip"><img class="chip__logo" src="assets/img/tech/dart-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Dart</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/javascript-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">JavaScript</li><li class="chip"><img class="chip__logo" src="assets/img/tech/sql.svg" alt="" width="16" height="16" loading="lazy" decoding="async">SQL</li><li class="chip"><img class="chip__logo" src="assets/img/tech/html5-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">HTML / CSS</li>
           </ul>
         </article>
 
         <article class="skill reveal">
           <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span>Backend</h3>
           <ul class="chips">
-            <li class="chip">Spring Boot</li><li class="chip">.NET / ASP.NET Core</li><li class="chip">Quarkus</li>
-            <li class="chip">Hibernate / JPA</li><li class="chip">REST APIs</li><li class="chip">GraphQL</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/spring-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Spring Boot</li><li class="chip"><img class="chip__logo" src="assets/img/tech/dotnetcore-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">.NET / ASP.NET Core</li><li class="chip"><img class="chip__logo" src="assets/img/tech/quarkus-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Quarkus</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/hibernate-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Hibernate / JPA</li><li class="chip">REST APIs</li><li class="chip"><img class="chip__logo" src="assets/img/tech/graphql-plain.svg" alt="" width="16" height="16" loading="lazy" decoding="async">GraphQL</li>
             <li class="chip">Microservices</li>
           </ul>
         </article>
@@ -253,23 +278,23 @@
         <article class="skill reveal">
           <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="2.5" y="4" width="13" height="11" rx="2"/><path d="M2.5 8h13"/><rect x="15" y="9" width="6.5" height="11" rx="1.8"/><path d="M17.6 17.6h1.3"/></svg></span>Frontend &amp; Mobile</h3>
           <ul class="chips">
-            <li class="chip">React</li><li class="chip">Next.js</li><li class="chip">Flutter</li>
-            <li class="chip">JavaFX</li><li class="chip">Bootstrap</li><li class="chip">jQuery</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/react-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">React</li><li class="chip"><img class="chip__logo chip__logo--invert" src="assets/img/tech/nextjs-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Next.js</li><li class="chip"><img class="chip__logo" src="assets/img/tech/flutter-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Flutter</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/java-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">JavaFX</li><li class="chip"><img class="chip__logo" src="assets/img/tech/bootstrap-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Bootstrap</li><li class="chip"><img class="chip__logo" src="assets/img/tech/jquery-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">jQuery</li>
           </ul>
         </article>
 
         <article class="skill reveal">
           <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg></span>Databases &amp; Caching</h3>
           <ul class="chips">
-            <li class="chip">MongoDB (Atlas)</li><li class="chip">PostgreSQL</li><li class="chip">MySQL</li>
-            <li class="chip">Oracle</li><li class="chip">Redis</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/mongodb-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">MongoDB (Atlas)</li><li class="chip"><img class="chip__logo" src="assets/img/tech/postgresql-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">PostgreSQL</li><li class="chip"><img class="chip__logo" src="assets/img/tech/mysql-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">MySQL</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/oracle-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Oracle</li><li class="chip"><img class="chip__logo" src="assets/img/tech/redis-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Redis</li>
           </ul>
         </article>
 
         <article class="skill reveal">
           <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19"/><path d="M6 15h4"/></svg></span>Payments &amp; Billing</h3>
           <ul class="chips">
-            <li class="chip">Stripe</li><li class="chip">SSLCommerz</li><li class="chip">Softpay (softPOS)</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/stripe.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Stripe</li><li class="chip">SSLCommerz</li><li class="chip">Softpay (softPOS)</li>
             <li class="chip">Subscriptions</li><li class="chip">Webhooks</li>
           </ul>
         </article>
@@ -277,7 +302,7 @@
         <article class="skill reveal">
           <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M3.5 11.5 20.5 4l-7 16.5-2.4-6.6z"/><path d="M11.1 13.9 20.5 4"/></svg></span>Messaging &amp; Search</h3>
           <ul class="chips">
-            <li class="chip">Apache Kafka</li><li class="chip">RabbitMQ</li><li class="chip">Elasticsearch</li>
+            <li class="chip"><img class="chip__logo chip__logo--white" src="assets/img/tech/apachekafka-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Apache Kafka</li><li class="chip"><img class="chip__logo" src="assets/img/tech/rabbitmq-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">RabbitMQ</li><li class="chip"><img class="chip__logo" src="assets/img/tech/elasticsearch-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Elasticsearch</li>
           </ul>
         </article>
 
@@ -293,9 +318,9 @@
         <article class="skill reveal">
           <h3><span class="skill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M14.5 5.2a4 4 0 0 0 5.3 5.3L21 12l-9 9-3.5-1.2A4 4 0 0 0 3.2 14L2 12.5l9-9z"/><path d="M7.5 16.5h.01"/></svg></span>DevOps &amp; Tools</h3>
           <ul class="chips">
-            <li class="chip">Docker</li><li class="chip">AWS / Azure / GCP</li><li class="chip">Git &amp; GitHub</li>
-            <li class="chip">Maven</li><li class="chip">Gradle</li><li class="chip">IntelliJ IDEA</li>
-            <li class="chip">Visual Studio</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/docker-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Docker</li><li class="chip">AWS / Azure / GCP</li><li class="chip"><img class="chip__logo" src="assets/img/tech/git-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Git &amp; GitHub</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/maven-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Maven</li><li class="chip"><img class="chip__logo chip__logo--white" src="assets/img/tech/gradle-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Gradle</li><li class="chip"><img class="chip__logo" src="assets/img/tech/intellij-original.svg" alt="" width="16" height="16" loading="lazy" decoding="async">IntelliJ IDEA</li>
+            <li class="chip"><img class="chip__logo" src="assets/img/tech/visualstudio-plain.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Visual Studio</li>
           </ul>
         </article>
       </div>
@@ -425,36 +450,41 @@
         <article class="project project--featured reveal">
           <div class="project__cover">
             <svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: a point-of-sale screen, an order total and a contactless card payment">
-              <rect class="pv-panel" x="42" y="26" width="168" height="128" rx="12"/>
-              <rect class="pv-soft" x="56" y="40" width="140" height="22" rx="6"/>
-              <rect class="pv-accent" x="64" y="47" width="36" height="8" rx="4"/>
-              <g class="pv-seq">
-                <rect class="pv-soft pv-pop" x="56" y="74" width="42" height="30" rx="6"/>
-                <rect class="pv-soft pv-pop" x="105" y="74" width="42" height="30" rx="6"/>
-                <rect class="pv-soft pv-pop" x="154" y="74" width="42" height="30" rx="6"/>
-                <rect class="pv-soft pv-pop" x="56" y="112" width="42" height="30" rx="6"/>
-                <rect class="pv-accent pv-pop" x="105" y="112" width="42" height="30" rx="6"/>
-              </g>
-              <rect class="pv-soft pv-pop" x="154" y="112" width="42" height="30" rx="6"/>
+                 aria-label="Illustration: a restaurant point-of-sale screen with a colour-coded menu, an itemised bill and a contactless card payment">
+      <rect class="pv-panel" x="42" y="22" width="180" height="136" rx="14" filter="url(#pvShadow)"/>
+      <rect x="42" y="22" width="180" height="136" rx="14" fill="url(#pvGlass)"/>
+      <rect class="pv-soft" x="56" y="36" width="152" height="24" rx="7"/>
+      <circle class="pv-green" cx="69" cy="48" r="4.5"/>
+      <rect class="pv-dim" x="81" y="45" width="54" height="6" rx="3"/>
+      <g class="pv-seq">
+        <g class="pv-pop"><rect class="pv-amber"  x="56"  y="70" width="46" height="34" rx="8"/><circle fill="#fff" opacity=".55" cx="79"  cy="87" r="7"/></g>
+        <g class="pv-pop"><rect class="pv-teal"   x="108" y="70" width="46" height="34" rx="8"/><rect fill="#fff" opacity=".55" x="124" y="79" width="14" height="16" rx="3"/></g>
+        <g class="pv-pop"><rect class="pv-red"    x="160" y="70" width="48" height="34" rx="8"/><path fill="#fff" opacity=".55" d="M175 95l9-16 9 16z"/></g>
+        <g class="pv-pop"><rect class="pv-green"  x="56"  y="112" width="46" height="34" rx="8"/><circle fill="#fff" opacity=".5" cx="79" cy="129" r="6"/></g>
+        <g class="pv-pop"><rect class="pv-pink"   x="108" y="112" width="46" height="34" rx="8"/><rect fill="#fff" opacity=".5" x="123" y="122" width="16" height="14" rx="4"/></g>
+      </g>
+      <g class="pv-pop"><rect class="pv-violet" x="160" y="112" width="48" height="34" rx="8"/><rect fill="#fff" opacity=".5" x="175" y="123" width="18" height="12" rx="3"/></g>
 
-              <rect class="pv-panel" x="248" y="20" width="150" height="140" rx="10"/>
-              <rect class="pv-dim" x="264" y="36" width="58" height="7" rx="3.5"/>
-              <rect class="pv-dim" x="264" y="58" width="72" height="6" rx="3"/><rect class="pv-dim" x="348" y="58" width="34" height="6" rx="3"/>
-              <rect class="pv-dim" x="264" y="76" width="58" height="6" rx="3"/><rect class="pv-dim" x="348" y="76" width="34" height="6" rx="3"/>
-              <rect class="pv-dim" x="264" y="94" width="66" height="6" rx="3"/><rect class="pv-dim" x="348" y="94" width="34" height="6" rx="3"/>
-              <line class="pv-line" x1="264" y1="112" x2="382" y2="112"/>
-              <rect class="pv-dim" x="264" y="126" width="44" height="10" rx="5"/>
-              <rect class="pv-accent pv-grow" x="316" y="126" width="66" height="10" rx="5"/>
+      <rect class="pv-panel" x="252" y="16" width="152" height="148" rx="11" filter="url(#pvShadow)"/>
+      <rect class="pv-dim" x="268" y="32" width="58" height="7" rx="3.5"/>
+      <circle class="pv-amber" cx="274" cy="58" r="4"/><rect class="pv-dim" x="284" y="55" width="58" height="6" rx="3"/><rect class="pv-dim" x="352" y="55" width="34" height="6" rx="3"/>
+      <circle class="pv-teal"  cx="274" cy="76" r="4"/><rect class="pv-dim" x="284" y="73" width="46" height="6" rx="3"/><rect class="pv-dim" x="352" y="73" width="34" height="6" rx="3"/>
+      <circle class="pv-red"   cx="274" cy="94" r="4"/><rect class="pv-dim" x="284" y="91" width="52" height="6" rx="3"/><rect class="pv-dim" x="352" y="91" width="34" height="6" rx="3"/>
+      <line class="pv-line" x1="268" y1="112" x2="388" y2="112"/>
+      <rect class="pv-dim" x="268" y="126" width="42" height="11" rx="5.5"/>
+      <rect class="pv-green pv-grow" x="318" y="126" width="70" height="11" rx="5.5"/>
 
-              <rect class="pv-panel pv-pop" x="436" y="74" width="118" height="72" rx="11"/>
-              <rect class="pv-accent" x="450" y="90" width="24" height="17" rx="4"/>
-              <rect class="pv-dim" x="450" y="120" width="62" height="7" rx="3.5"/>
-              <g class="pv-stroke pv-seq">
-                <path class="pv-fade" d="M566 78a20 20 0 0 1 0 28"/>
-                <path class="pv-fade" d="M580 68a36 36 0 0 1 0 48"/>
-                <path class="pv-fade" d="M594 58a52 52 0 0 1 0 68"/>
-              </g>
+      <rect x="436" y="68" width="124" height="78" rx="12" fill="url(#pvCard)" filter="url(#pvShadow)"/>
+      <rect x="436" y="68" width="124" height="78" rx="12" fill="url(#pvGlass)"/>
+      <rect class="pv-amber" x="450" y="84" width="27" height="20" rx="4"/>
+      <rect fill="#fff" opacity=".38" x="450" y="120" width="48" height="6" rx="3"/>
+      <circle class="pv-red"   cx="516" cy="123" r="13" opacity=".92"/>
+      <circle class="pv-amber" cx="532" cy="123" r="13" opacity=".85"/>
+      <g class="pv-seq" fill="none" stroke-width="3.2" stroke-linecap="round">
+        <path class="pv-s-green pv-fade" d="M574 76a20 20 0 0 1 0 30"/>
+        <path class="pv-s-green pv-fade" d="M588 66a36 36 0 0 1 0 50"/>
+        <path class="pv-s-green pv-fade" d="M602 56a52 52 0 0 1 0 70"/>
+      </g>
             </svg>
           </div>
           <div class="project__top">
@@ -493,24 +523,25 @@
         <article class="project reveal">
           <div class="project__cover">
             <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: a DRM-locked video player beside a list of lessons">
-              <rect class="pv-panel" x="20" y="28" width="176" height="108" rx="10"/>
-              <circle class="pv-accent pv-pop" cx="108" cy="76" r="21"/>
-              <path class="pv-pop" d="M102 68l14 8-14 8z" fill="var(--bg)"/>
-              <rect class="pv-dim" x="34" y="116" width="148" height="5" rx="2.5"/>
-              <rect class="pv-accent pv-grow" x="34" y="116" width="148" height="5" rx="2.5"/>
-              <rect class="pv-panel pv-pop" x="162" y="38" width="26" height="26" rx="8"/>
-              <path class="pv-stroke" style="stroke-width:1.6" d="M170 50v-3a5 5 0 0 1 10 0v3"/>
-              <rect class="pv-accent" x="169" y="49" width="12" height="9" rx="2"/>
-              <g class="pv-seq">
-                <rect class="pv-soft pv-pop" x="210" y="32" width="88" height="26" rx="7"/>
-                <rect class="pv-soft pv-pop" x="210" y="66" width="88" height="26" rx="7"/>
-                <rect class="pv-soft pv-pop" x="210" y="100" width="88" height="26" rx="7"/>
-              </g>
-              <rect class="pv-accent" x="220" y="42" width="8" height="7" rx="2"/>
-              <rect class="pv-dim" x="234" y="42" width="52" height="6" rx="3"/>
-              <rect class="pv-dim" x="220" y="76" width="66" height="6" rx="3"/>
-              <rect class="pv-dim" x="220" y="110" width="44" height="6" rx="3"/>
+                 aria-label="Illustration: a video lesson playing behind a DRM lock, beside a list of course modules">
+      <rect x="20" y="26" width="178" height="110" rx="11" fill="url(#pvVideo)" filter="url(#pvShadow)"/>
+      <rect x="20" y="26" width="178" height="110" rx="11" fill="url(#pvGlass)"/>
+      <circle cx="60" cy="60" r="16" fill="#fff" opacity=".14"/>
+      <circle cx="150" cy="104" r="24" fill="#fff" opacity=".10"/>
+      <circle class="pv-pop" cx="109" cy="76" r="23" fill="#fff" opacity=".95"/>
+      <path class="pv-pop" d="M102 67l17 9-17 9z" fill="#4338ca"/>
+      <rect fill="#fff" opacity=".3" x="34" y="116" width="150" height="5" rx="2.5"/>
+      <rect class="pv-red pv-grow" x="34" y="116" width="150" height="5" rx="2.5"/>
+      <g class="pv-pop">
+        <rect class="pv-amber" x="162" y="36" width="26" height="26" rx="8" filter="url(#pvShadow)"/>
+        <path d="M170 48v-3a5 5 0 0 1 10 0v3" fill="none" stroke="#78350f" stroke-width="2" stroke-linecap="round"/>
+        <rect fill="#78350f" x="170" y="47" width="10" height="8" rx="2"/>
+      </g>
+      <g class="pv-seq">
+        <g class="pv-pop"><rect class="pv-soft" x="208" y="30" width="92" height="28" rx="8"/><rect class="pv-green" x="216" y="38" width="12" height="12" rx="3"/><rect class="pv-dim" x="234" y="41" width="56" height="6" rx="3"/></g>
+        <g class="pv-pop"><rect class="pv-soft" x="208" y="64" width="92" height="28" rx="8"/><rect class="pv-blue"  x="216" y="72" width="12" height="12" rx="3"/><rect class="pv-dim" x="234" y="75" width="44" height="6" rx="3"/></g>
+        <g class="pv-pop"><rect class="pv-soft" x="208" y="98" width="92" height="28" rx="8"/><rect class="pv-violet" x="216" y="106" width="12" height="12" rx="3"/><rect class="pv-dim" x="234" y="109" width="52" height="6" rx="3"/></g>
+      </g>
             </svg>
           </div>
           <div class="project__top">
@@ -545,24 +576,24 @@
         <article class="project reveal">
           <div class="project__cover">
             <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: a search bar above a branching clinical decision algorithm">
-              <rect class="pv-panel" x="30" y="20" width="260" height="28" rx="14"/>
-              <circle class="pv-stroke" style="stroke-width:1.6" cx="50" cy="33" r="6"/>
-              <line class="pv-stroke" style="stroke-width:1.6" x1="55" y1="38" x2="60" y2="43"/>
-              <rect class="pv-dim" x="72" y="30" width="96" height="6" rx="3"/>
+                 aria-label="Illustration: a searchable clinical algorithm branching into a red and a green outcome">
+      <rect class="pv-panel" x="28" y="18" width="264" height="28" rx="14" filter="url(#pvShadow)"/>
+      <circle cx="48" cy="32" r="6.5" fill="none" stroke="var(--pv-blue)" stroke-width="2"/>
+      <line x1="53" y1="37" x2="59" y2="43" stroke="var(--pv-blue)" stroke-width="2" stroke-linecap="round"/>
+      <rect class="pv-dim" x="72" y="29" width="96" height="6" rx="3"/>
+      <g class="pv-pop"><rect class="pv-red" x="258" y="25" width="22" height="14" rx="4"/><path d="M267 28v8M265 32h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
 
-              <rect class="pv-panel" x="124" y="62" width="72" height="26" rx="8"/>
-              <rect class="pv-accent" x="136" y="72" width="34" height="6" rx="3"/>
-              <path class="pv-line" d="M160 88v14H86v12"/>
-              <path class="pv-stroke pv-fade" style="stroke-width:1.8" d="M160 88v14h74v12"/>
-              <g class="pv-seq">
-                <rect class="pv-panel pv-pop" x="50" y="114" width="72" height="26" rx="8"/>
-                <rect class="pv-panel pv-pop" x="198" y="114" width="72" height="26" rx="8"/>
-              </g>
-              <rect class="pv-dim" x="62" y="124" width="38" height="6" rx="3"/>
-              <rect class="pv-accent" x="210" y="124" width="38" height="6" rx="3"/>
-              <path class="pv-stroke pv-fade" style="stroke-width:1.8" d="M234 140v10"/>
-              <rect class="pv-accent2 pv-pop" x="220" y="150" width="28" height="10" rx="5"/>
+      <rect class="pv-blue" x="124" y="60" width="74" height="28" rx="9" filter="url(#pvShadow)"/>
+      <rect fill="#fff" opacity=".62" x="136" y="70" width="38" height="7" rx="3.5"/>
+      <path class="pv-line" d="M161 88v14H84v12"/>
+      <path class="pv-s-green pv-fade" fill="none" stroke-width="2.4" stroke-linecap="round" d="M161 88v14h76v12"/>
+
+      <g class="pv-seq">
+        <g class="pv-pop"><rect class="pv-panel" x="48" y="114" width="72" height="28" rx="9"/><circle class="pv-amber" cx="62" cy="128" r="5"/><rect class="pv-dim" x="74" y="125" width="34" height="6" rx="3"/></g>
+        <g class="pv-pop"><rect class="pv-green" x="200" y="114" width="74" height="28" rx="9" filter="url(#pvShadow)"/><path d="M214 128l5 5 10-11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect fill="#fff" opacity=".6" x="236" y="125" width="26" height="6" rx="3"/></g>
+      </g>
+      <path class="pv-s-red pv-fade" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+            d="M40 162h30l7-14 9 26 8-19 6 7h180"/>
             </svg>
           </div>
           <div class="project__top">
@@ -591,25 +622,32 @@
         <article class="project reveal">
           <div class="project__cover">
             <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: a row of colleague avatars above two intranet news cards">
-              <g class="pv-seq">
-                <circle class="pv-accent pv-pop" cx="42" cy="40" r="14"/>
-                <circle class="pv-soft pv-pop" cx="76" cy="40" r="14"/>
-                <circle class="pv-soft pv-pop" cx="110" cy="40" r="14"/>
-                <circle class="pv-accent2 pv-pop" cx="144" cy="40" r="14"/>
-              </g>
-              <rect class="pv-dim" x="172" y="32" width="54" height="6" rx="3"/>
-              <rect class="pv-dim" x="172" y="44" width="34" height="6" rx="3"/>
+                 aria-label="Illustration: colleagues on an intranet with published news posts">
+      <g class="pv-seq">
+        <g class="pv-pop"><circle class="pv-amber" cx="42" cy="40" r="15"/><circle fill="#fff" opacity=".55" cx="42" cy="35" r="5"/><path fill="#fff" opacity=".55" d="M32 50a10 10 0 0 1 20 0z"/></g>
+        <g class="pv-pop"><circle class="pv-teal" cx="76" cy="40" r="15"/><circle fill="#fff" opacity=".55" cx="76" cy="35" r="5"/><path fill="#fff" opacity=".55" d="M66 50a10 10 0 0 1 20 0z"/></g>
+        <g class="pv-pop"><circle class="pv-pink" cx="110" cy="40" r="15"/><circle fill="#fff" opacity=".55" cx="110" cy="35" r="5"/><path fill="#fff" opacity=".55" d="M100 50a10 10 0 0 1 20 0z"/></g>
+        <g class="pv-pop"><circle class="pv-violet" cx="144" cy="40" r="15"/><circle fill="#fff" opacity=".55" cx="144" cy="35" r="5"/><path fill="#fff" opacity=".55" d="M134 50a10 10 0 0 1 20 0z"/></g>
+      </g>
+      <circle class="pv-green" cx="155" cy="50" r="4.5" stroke="var(--surface)" stroke-width="2"/>
+      <rect class="pv-dim" x="176" y="32" width="56" height="6" rx="3"/>
+      <rect class="pv-dim" x="176" y="44" width="34" height="6" rx="3"/>
 
-              <rect class="pv-panel" x="26" y="72" width="128" height="84" rx="9"/>
-              <rect class="pv-soft" x="38" y="84" width="104" height="32" rx="6"/>
-              <rect class="pv-dim" x="38" y="124" width="82" height="6" rx="3"/>
-              <rect class="pv-dim" x="38" y="136" width="56" height="6" rx="3"/>
+      <rect class="pv-panel" x="26" y="70" width="128" height="88" rx="10" filter="url(#pvShadow)"/>
+      <rect class="pv-teal" x="38" y="82" width="104" height="34" rx="7"/>
+      <circle fill="#fff" opacity=".45" cx="60" cy="94" r="7"/>
+      <path fill="#fff" opacity=".45" d="M38 116l24-18 20 15 14-9 26 12v5H38z"/>
+      <rect class="pv-dim" x="38" y="126" width="84" height="6" rx="3"/>
+      <rect class="pv-dim" x="38" y="138" width="56" height="6" rx="3"/>
 
-              <rect class="pv-panel pv-pop" x="166" y="72" width="128" height="84" rx="9"/>
-              <rect class="pv-accent pv-pop" x="178" y="84" width="104" height="32" rx="6" opacity=".3"/>
-              <rect class="pv-dim" x="178" y="124" width="70" height="6" rx="3"/>
-              <rect class="pv-dim" x="178" y="136" width="48" height="6" rx="3"/>
+      <g class="pv-pop">
+        <rect class="pv-panel" x="166" y="70" width="128" height="88" rx="10" filter="url(#pvShadow)"/>
+        <rect class="pv-orange" x="178" y="82" width="104" height="34" rx="7"/>
+        <circle fill="#fff" opacity=".45" cx="200" cy="94" r="7"/>
+        <path fill="#fff" opacity=".45" d="M178 116l22-16 18 13 16-10 28 13v5h-84z"/>
+        <rect class="pv-dim" x="178" y="126" width="70" height="6" rx="3"/>
+        <rect class="pv-dim" x="178" y="138" width="48" height="6" rx="3"/>
+      </g>
             </svg>
           </div>
           <div class="project__top">
@@ -637,23 +675,20 @@
         <article class="project reveal">
           <div class="project__cover">
             <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: a course-completion progress ring beside a list of lessons">
-              <circle cx="74" cy="90" r="33" fill="none" stroke="var(--border-strong)" stroke-width="9"/>
-              <circle class="pv-draw" cx="74" cy="90" r="33" fill="none" stroke="var(--accent)"
-                      stroke-width="9" stroke-linecap="round" transform="rotate(-90 74 90)"/>
-              <rect class="pv-accent" x="60" y="86" width="28" height="8" rx="4"/>
-
-              <g class="pv-seq">
-                <rect class="pv-panel pv-pop" x="140" y="36" width="152" height="30" rx="8"/>
-                <rect class="pv-panel pv-pop" x="140" y="76" width="152" height="30" rx="8"/>
-                <rect class="pv-panel pv-pop" x="140" y="116" width="152" height="30" rx="8"/>
-              </g>
-              <rect class="pv-accent" x="152" y="47" width="10" height="8" rx="2"/>
-              <rect class="pv-dim" x="170" y="47" width="72" height="7" rx="3.5"/>
-              <rect class="pv-accent" x="152" y="87" width="10" height="8" rx="2"/>
-              <rect class="pv-dim" x="170" y="87" width="88" height="7" rx="3.5"/>
-              <rect class="pv-soft" x="152" y="127" width="10" height="8" rx="2"/>
-              <rect class="pv-dim" x="170" y="127" width="58" height="7" rx="3.5"/>
+                 aria-label="Illustration: a completed course progress ring with a certificate and a module list">
+      <circle cx="72" cy="86" r="34" fill="none" stroke="var(--border-strong)" stroke-width="10"/>
+      <circle class="pv-draw" cx="72" cy="86" r="34" fill="none" stroke="url(#pvRing)"
+              stroke-width="10" stroke-linecap="round" transform="rotate(-90 72 86)"/>
+      <path d="M62 86l7 8 15-17" fill="none" stroke="var(--pv-green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="pv-pop">
+        <circle cx="72" cy="146" r="17" fill="url(#pvGold)" filter="url(#pvShadow)"/>
+        <path d="M72 138l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="#7c2d12" opacity=".55"/>
+      </g>
+      <g class="pv-seq">
+        <g class="pv-pop"><rect class="pv-panel" x="134" y="30" width="158" height="32" rx="9"/><rect class="pv-green" x="146" y="41" width="11" height="11" rx="3"/><rect class="pv-dim" x="165" y="43" width="74" height="7" rx="3.5"/></g>
+        <g class="pv-pop"><rect class="pv-panel" x="134" y="72" width="158" height="32" rx="9"/><rect class="pv-green" x="146" y="83" width="11" height="11" rx="3"/><rect class="pv-dim" x="165" y="85" width="90" height="7" rx="3.5"/></g>
+        <g class="pv-pop"><rect class="pv-panel" x="134" y="114" width="158" height="32" rx="9"/><rect class="pv-amber" x="146" y="125" width="11" height="11" rx="3"/><rect class="pv-dim" x="165" y="127" width="60" height="7" rx="3.5"/></g>
+      </g>
             </svg>
           </div>
           <div class="project__top">
@@ -681,19 +716,22 @@
         <article class="project reveal">
           <div class="project__cover">
             <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: a ledger of account transactions next to a padlock for role-based access">
-              <rect class="pv-panel" x="26" y="28" width="196" height="126" rx="10"/>
-              <rect class="pv-soft" x="26" y="28" width="196" height="28" rx="10"/>
-              <rect class="pv-dim" x="40" y="39" width="48" height="6" rx="3"/>
-              <rect class="pv-dim" x="148" y="39" width="34" height="6" rx="3"/>
-              <g class="pv-seq">
-                <g class="pv-pop"><rect class="pv-dim" x="40" y="72" width="72" height="6" rx="3"/><rect class="pv-accent" x="156" y="70" width="48" height="9" rx="4.5"/></g>
-                <g class="pv-pop"><rect class="pv-dim" x="40" y="96" width="58" height="6" rx="3"/><rect class="pv-accent" x="156" y="94" width="48" height="9" rx="4.5" opacity=".62"/></g>
-                <g class="pv-pop"><rect class="pv-dim" x="40" y="120" width="80" height="6" rx="3"/><rect class="pv-accent" x="156" y="118" width="48" height="9" rx="4.5" opacity=".34"/></g>
-              </g>
-              <rect class="pv-panel pv-pop" x="238" y="62" width="58" height="58" rx="13"/>
-              <path class="pv-stroke" d="M255 90v-8a12 12 0 0 1 24 0v8"/>
-              <rect class="pv-accent" x="253" y="88" width="28" height="22" rx="5"/>
+                 aria-label="Illustration: an account ledger of credits and debits secured behind a lock">
+      <rect class="pv-panel" x="24" y="26" width="200" height="128" rx="11" filter="url(#pvShadow)"/>
+      <rect class="pv-soft" x="24" y="26" width="200" height="28" rx="11"/>
+      <rect class="pv-dim" x="38" y="37" width="48" height="6" rx="3"/>
+      <rect class="pv-dim" x="150" y="37" width="34" height="6" rx="3"/>
+      <g class="pv-seq">
+        <g class="pv-pop"><path class="pv-green" d="M42 74l5-7 5 7z"/><rect class="pv-dim" x="60" y="70" width="62" height="6" rx="3"/><rect class="pv-green" x="152" y="68" width="52" height="10" rx="5"/></g>
+        <g class="pv-pop"><path class="pv-red" d="M42 92l5 7 5-7z"/><rect class="pv-dim" x="60" y="94" width="48" height="6" rx="3"/><rect class="pv-red" x="152" y="92" width="52" height="10" rx="5" opacity=".85"/></g>
+        <g class="pv-pop"><path class="pv-green" d="M42 122l5-7 5 7z"/><rect class="pv-dim" x="60" y="118" width="70" height="6" rx="3"/><rect class="pv-green" x="152" y="116" width="52" height="10" rx="5" opacity=".7"/></g>
+      </g>
+      <g class="pv-pop">
+        <rect x="240" y="58" width="60" height="62" rx="14" fill="url(#pvGold)" filter="url(#pvShadow)"/>
+        <path d="M257 88v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#78350f" stroke-width="3.4" stroke-linecap="round"/>
+        <rect fill="#78350f" x="255" y="86" width="30" height="24" rx="6"/>
+        <circle fill="url(#pvGold)" cx="270" cy="97" r="4"/>
+      </g>
             </svg>
           </div>
           <div class="project__top">
@@ -714,28 +752,26 @@
         <article class="project reveal">
           <div class="project__cover">
             <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: an ERP dashboard with KPI tiles above a bar chart">
-              <g class="pv-seq">
-                <rect class="pv-panel pv-pop" x="24" y="24" width="84" height="44" rx="9"/>
-                <rect class="pv-panel pv-pop" x="118" y="24" width="84" height="44" rx="9"/>
-                <rect class="pv-panel pv-pop" x="212" y="24" width="84" height="44" rx="9"/>
-              </g>
-              <rect class="pv-accent" x="36" y="38" width="26" height="9" rx="4.5"/>
-              <rect class="pv-dim" x="36" y="53" width="46" height="5" rx="2.5"/>
-              <rect class="pv-accent2" x="130" y="38" width="26" height="9" rx="4.5"/>
-              <rect class="pv-dim" x="130" y="53" width="38" height="5" rx="2.5"/>
-              <rect class="pv-accent" x="224" y="38" width="26" height="9" rx="4.5" opacity=".6"/>
-              <rect class="pv-dim" x="224" y="53" width="52" height="5" rx="2.5"/>
-
-              <rect class="pv-panel" x="24" y="80" width="272" height="76" rx="9"/>
-              <line class="pv-line" x1="42" y1="140" x2="278" y2="140"/>
-              <g class="pv-seq">
-                <rect class="pv-accent pv-rise" x="56" y="106" width="20" height="34" rx="4"/>
-                <rect class="pv-accent pv-rise" x="96" y="96" width="20" height="44" rx="4"/>
-                <rect class="pv-accent pv-rise" x="136" y="114" width="20" height="26" rx="4"/>
-                <rect class="pv-accent pv-rise" x="176" y="92" width="20" height="48" rx="4"/>
-                <rect class="pv-accent2 pv-rise" x="216" y="102" width="20" height="38" rx="4"/>
-              </g>
+                 aria-label="Illustration: an ERP dashboard with KPI tiles, a bar chart and a donut chart">
+      <g class="pv-seq">
+        <g class="pv-pop"><rect class="pv-panel" x="22" y="22" width="88" height="46" rx="10"/><rect class="pv-green" x="34" y="34" width="26" height="10" rx="5"/><rect class="pv-dim" x="34" y="51" width="46" height="5" rx="2.5"/><path class="pv-green" d="M92 46l6-8 6 8z"/></g>
+        <g class="pv-pop"><rect class="pv-panel" x="118" y="22" width="88" height="46" rx="10"/><rect class="pv-violet" x="130" y="34" width="26" height="10" rx="5"/><rect class="pv-dim" x="130" y="51" width="38" height="5" rx="2.5"/><path class="pv-red" d="M188 40l6 8 6-8z"/></g>
+        <g class="pv-pop"><rect class="pv-panel" x="214" y="22" width="84" height="46" rx="10"/><rect class="pv-amber" x="226" y="34" width="26" height="10" rx="5"/><rect class="pv-dim" x="226" y="51" width="50" height="5" rx="2.5"/></g>
+      </g>
+      <rect class="pv-panel" x="22" y="80" width="184" height="78" rx="10" filter="url(#pvShadow)"/>
+      <line class="pv-line" x1="38" y1="142" x2="192" y2="142"/>
+      <g class="pv-seq">
+        <rect class="pv-teal pv-rise"   x="48"  y="108" width="20" height="34" rx="4"/>
+        <rect class="pv-blue pv-rise"   x="80"  y="98"  width="20" height="44" rx="4"/>
+        <rect class="pv-amber pv-rise"  x="112" y="116" width="20" height="26" rx="4"/>
+        <rect class="pv-green pv-rise"  x="144" y="92"  width="20" height="50" rx="4"/>
+        <rect class="pv-violet pv-rise" x="176" y="104" width="16" height="38" rx="4"/>
+      </g>
+      <rect class="pv-panel" x="216" y="80" width="82" height="78" rx="10" filter="url(#pvShadow)"/>
+      <circle cx="257" cy="119" r="26" fill="none" stroke="var(--pv-blue)" stroke-width="11"/>
+      <circle class="pv-draw" cx="257" cy="119" r="26" fill="none" stroke="var(--pv-green)" stroke-width="11"
+              stroke-dasharray="60 200" transform="rotate(-90 257 119)"/>
+      <circle cx="257" cy="119" r="14" fill="var(--surface)"/>
             </svg>
           </div>
           <div class="project__top">
@@ -762,28 +798,28 @@
         <article class="project reveal">
           <div class="project__cover">
             <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img"
-                 aria-label="Illustration: a desktop application window listing stock items beside a barcode being scanned">
-              <rect class="pv-panel" x="24" y="24" width="272" height="132" rx="10"/>
-              <rect class="pv-soft" x="24" y="24" width="272" height="26" rx="10"/>
-              <circle class="pv-accent" cx="44" cy="37" r="4"/>
-              <circle class="pv-dim" cx="58" cy="37" r="4"/>
-              <circle class="pv-dim" cx="72" cy="37" r="4"/>
-              <g class="pv-seq">
-                <rect class="pv-dim pv-pop" x="44" y="68" width="92" height="7" rx="3.5"/>
-                <rect class="pv-dim pv-pop" x="44" y="88" width="72" height="7" rx="3.5"/>
-                <rect class="pv-dim pv-pop" x="44" y="108" width="86" height="7" rx="3.5"/>
-                <rect class="pv-dim pv-pop" x="44" y="128" width="62" height="7" rx="3.5"/>
-              </g>
-              <rect class="pv-soft" x="166" y="62" width="108" height="78" rx="8"/>
-              <g fill="var(--text)" opacity=".5">
-                <rect x="178" y="78" width="4" height="40"/><rect x="186" y="78" width="2" height="40"/>
-                <rect x="192" y="78" width="5" height="40"/><rect x="201" y="78" width="2" height="40"/>
-                <rect x="207" y="78" width="3" height="40"/><rect x="214" y="78" width="5" height="40"/>
-                <rect x="223" y="78" width="2" height="40"/><rect x="229" y="78" width="4" height="40"/>
-                <rect x="237" y="78" width="3" height="40"/><rect x="244" y="78" width="5" height="40"/>
-                <rect x="253" y="78" width="2" height="40"/><rect x="259" y="78" width="4" height="40"/>
-              </g>
-              <rect class="pv-accent pv-scan" x="172" y="72" width="96" height="3" rx="1.5"/>
+                 aria-label="Illustration: a shop management desktop app listing stock next to a barcode being scanned">
+      <rect class="pv-panel" x="22" y="22" width="276" height="136" rx="11" filter="url(#pvShadow)"/>
+      <rect class="pv-soft" x="22" y="22" width="276" height="26" rx="11"/>
+      <circle class="pv-red" cx="42" cy="35" r="4.5"/>
+      <circle class="pv-amber" cx="57" cy="35" r="4.5"/>
+      <circle class="pv-green" cx="72" cy="35" r="4.5"/>
+      <g class="pv-seq">
+        <g class="pv-pop"><rect class="pv-teal" x="40" y="64" width="10" height="10" rx="3"/><rect class="pv-dim" x="58" y="65" width="82" height="7" rx="3.5"/><rect class="pv-green" x="150" y="63" width="26" height="11" rx="5.5"/></g>
+        <g class="pv-pop"><rect class="pv-amber" x="40" y="86" width="10" height="10" rx="3"/><rect class="pv-dim" x="58" y="87" width="66" height="7" rx="3.5"/><rect class="pv-amber" x="150" y="85" width="26" height="11" rx="5.5"/></g>
+        <g class="pv-pop"><rect class="pv-violet" x="40" y="108" width="10" height="10" rx="3"/><rect class="pv-dim" x="58" y="109" width="76" height="7" rx="3.5"/><rect class="pv-green" x="150" y="107" width="26" height="11" rx="5.5"/></g>
+        <g class="pv-pop"><rect class="pv-pink" x="40" y="130" width="10" height="10" rx="3"/><rect class="pv-dim" x="58" y="131" width="58" height="7" rx="3.5"/><rect class="pv-red" x="150" y="129" width="26" height="11" rx="5.5"/></g>
+      </g>
+      <rect fill="#fff" x="196" y="60" width="88" height="82" rx="8" filter="url(#pvShadow)"/>
+      <g fill="#111827">
+        <rect x="205" y="72" width="4" height="46"/><rect x="213" y="72" width="2" height="46"/>
+        <rect x="219" y="72" width="5" height="46"/><rect x="228" y="72" width="2" height="46"/>
+        <rect x="234" y="72" width="3" height="46"/><rect x="241" y="72" width="5" height="46"/>
+        <rect x="250" y="72" width="2" height="46"/><rect x="256" y="72" width="4" height="46"/>
+        <rect x="264" y="72" width="3" height="46"/><rect x="271" y="72" width="5" height="46"/>
+      </g>
+      <rect fill="#111827" opacity=".5" x="205" y="126" width="71" height="5" rx="2"/>
+      <rect class="pv-red pv-scan" x="200" y="66" width="80" height="3.5" rx="1.75"/>
             </svg>
           </div>
           <div class="project__top">
