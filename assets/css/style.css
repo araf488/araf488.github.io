@@ -208,7 +208,10 @@ strong { color: var(--text); font-weight: 600; }
 
 .hero__glow {
   position: absolute; top: -320px; left: 50%; transform: translateX(-50%);
-  width: min(1100px, 130vw); height: 720px; pointer-events: none; z-index: 0;
+  /* Kept within the hero's own width. At 130vw it hung outside the viewport
+     and relied on overflow-x clipping, which iOS Safari applies less
+     predictably than desktop browsers. */
+  width: min(1100px, 100%); height: 720px; pointer-events: none; z-index: 0;
   background:
     radial-gradient(circle at 30% 40%, var(--accent-wash), transparent 62%),
     radial-gradient(circle at 70% 45%, color-mix(in srgb, var(--accent-2) 14%, transparent), transparent 60%);
@@ -341,10 +344,10 @@ strong { color: var(--text); font-weight: 600; }
 .card p { margin: 0; font-size: .89rem; color: var(--text-faint); line-height: 1.6; }
 
 /* -------------------------------- Skills -------------------------------- */
-.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.1rem; }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 1.1rem; }
 
 .skill {
-  padding: 1.5rem; border-radius: var(--radius);
+  min-width: 0; padding: 1.5rem; border-radius: var(--radius);
   background: var(--surface); border: 1px solid var(--border);
   transition: border-color .25s var(--ease), transform .25s var(--ease);
 }
@@ -432,10 +435,10 @@ strong { color: var(--text); font-weight: 600; }
 .tl__points li:last-child { margin-bottom: 0; }
 
 /* ------------------------------- Projects ------------------------------- */
-.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.2rem; }
+.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 1.2rem; }
 
 .project {
-  display: flex; flex-direction: column;
+  display: flex; flex-direction: column; min-width: 0;
   padding: 1.6rem; border-radius: var(--radius);
   background: var(--surface); border: 1px solid var(--border);
   transition: transform .25s var(--ease), border-color .25s var(--ease), box-shadow .25s var(--ease);
@@ -557,7 +560,7 @@ strong { color: var(--text); font-weight: 600; }
 .projects__more a { font-weight: 600; border-bottom: 1px solid var(--accent-line); }
 
 /* ------------------------------- Education ------------------------------ */
-.edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.1rem; }
+.edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 1.1rem; }
 
 .edu__item {
   padding: 1.5rem; border-radius: var(--radius);
@@ -575,7 +578,7 @@ strong { color: var(--text); font-weight: 600; }
 
 /* -------------------------------- Contact ------------------------------- */
 .contact {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
   gap: 1rem; max-width: 940px; margin-inline: auto;
 }
 .contact__card {
@@ -638,6 +641,11 @@ strong { color: var(--text); font-weight: 600; }
 @media (max-width: 780px) {
   .nav__burger { display: flex; }
 
+  /* .nav__links carries the margin-left:auto that right-aligns the header,
+     but below this width it goes position:fixed and leaves the flow — so
+     the actions have to claim the free space themselves. */
+  .nav__actions { margin-left: auto; }
+
   .nav__links {
     position: fixed; inset: 72px 0 auto 0; z-index: 99;
     flex-direction: column; align-items: stretch; gap: .2rem;
@@ -653,9 +661,6 @@ strong { color: var(--text); font-weight: 600; }
 
   .about__cards { grid-template-columns: 1fr; }
   .projects { grid-template-columns: 1fr; }
-  /* The 32:9 banner collapses to a ~90px sliver once the card is one column
-     wide, so the featured project falls back to the standard cover ratio. */
-  .project--featured .project__cover { aspect-ratio: 16 / 9; }
   .footer__inner { justify-content: center; text-align: center; }
 }
 
